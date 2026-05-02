@@ -1,0 +1,15 @@
+services:
+  open-design:
+    build: .
+    ports:
+      - "7457:7457"
+      - "5175:5175"
+    env_file:
+      - .env
+    environment:
+      - GITHUB_TOKEN=${GITHUB_TOKEN}
+    volumes:
+      - od-data:/app/.od
+
+volumes:
+  od-data:
