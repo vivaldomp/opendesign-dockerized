@@ -33,6 +33,8 @@ To make Open Design work seamlessly inside Docker, we implemented several key ad
 Clone this repository and create your `.env` file:
 
 ```bash
+git clone https://github.com/vivaldomp/opendesign-dockerized
+cd opendesign-dockerized
 cp .env.sample .env
 ```
 
